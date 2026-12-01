@@ -1,0 +1,6 @@
+{
+  "name": "أستاذي — معلمك الخاص، بضغطة وحدة",
+  "description": "منصة أستاذي للعثور على أفضل المدرسين الخصوصيين في العراق وحجز الحصص الحضورية والأونلاين بسهولة (نموذج تجريبي من أحمد ديجتل).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
